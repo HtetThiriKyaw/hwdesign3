@@ -1,0 +1,149 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.main {}
+
+.main .heading {
+    display: flex;
+    padding-left: 60px;
+    gap: 250px;
+    padding-top: 100px;
+    padding-bottom: 40px;
+}
+
+.main .heading .a1 {
+    font-size: 100px;
+    color: green;
+}
+
+.main .heading .a2 {
+    font-size: 100px;
+    color: green;
+}
+
+.main .heading .a3 {
+    font-size: 100px;
+    color: green;
+}
+
+.main .heading .a4 {
+    font-size: 100px;
+    color: green;
+}
+
+.main .heading .a5 {
+    font-size: 100px;
+    color: green;
+}
+
+.main .img {
+    padding-left: 60px;
+    display: flex;
+    gap: 152px;
+    padding-bottom: 40px;
+
+}
+
+.main .img .img1 {
+    width: 150px;
+    height: 220px;
+}
+
+.main .img .img2 {
+    width: 150px;
+    height: 220px;
+}
+
+.main .img .img3 {
+    width: 150px;
+    height: 220px;
+}
+
+.main .img .img4 {
+    width: 150px;
+    height: 220px;
+}
+
+.main .img .img5 {
+    width: 150px;
+    height: 220px;
+}
+
+.main .dec {
+    display: flex;
+    padding-left: 60px;
+    gap: 40px;
+    padding-right: 25px;
+    padding-bottom: 30px;
+}
+
+.main .dec .dec1 {
+    font-size: 17px;
+
+}
+
+.main .dec .dec2 {
+    font-size: 17px;
+
+}
+
+.main .dec .dec3 {
+    font-size: 17px;
+
+}
+
+.main .dec .dec4 {
+    font-size: 17px;
+
+}
+
+.main .dec .dec5 {
+    font-size: 17px;
+
+}
+
+.main .text-line {
+    display: flex;
+   padding-left: 58px;
+}
+
+.main .text-line .line1 {
+    flex: 0.18;
+    height: 10px;
+    background-color: aquamarine;
+}
+
+.main .text-line .line2 {
+    
+
+    flex: 0.19;
+    height: 10px;
+    background-color: wheat;
+}
+
+.main .text-line .line3 {
+  
+
+    flex: 0.22;
+    height: 10px;
+    background-color: yellowgreen;
+}
+
+.main .text-line .line4 {
+    
+
+    flex: 0.19;
+    height: 10px;
+    background-color: yellow;
+}
+
+.main .text-line .line5 {
+    
+
+    flex: 0.19;
+    height: 10px;
+    background-color: orangered;
+}
+
